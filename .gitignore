@@ -57,9 +57,6 @@ src/dev/tests/harness/logs/
 # describes a working attack against shipped code is held here and never
 # tracked. See .agents/AGENTS.md -> "Security-sensitive tickets (.secret/)".
 .agents/tickets/.secret/
-# Former name of the folder above. Keep until every local checkout has moved its
-# secret files to tickets/, so a pull never leaves them unignored.
-.agents/issues/.secret/
 
 # Logs and captures. Regenerated every run; carry account/machine names and,
 # in transport traces, real key material.
